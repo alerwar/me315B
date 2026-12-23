@@ -13,7 +13,7 @@ library(RSQLite)
 ```{r}
 #1
 path <- getwd()
-fname <- file.path(path, "uwmadison.sqlite3")
+fname <- file.path(path, "datasets", "uwmadison.sqlite3")
 conn <- dbConnect(RSQLite::SQLite(), fname)
 ```
 

@@ -9,7 +9,7 @@ editor: visual
 library(DBI)
 library(RSQLite)
 
-con <- dbConnect(SQLite(), "me315.sqlite")
+con <- dbConnect(SQLite(), "datasets/me315.sqlite")
 ```
 
 ## ORDER BY

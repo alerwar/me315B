@@ -75,7 +75,7 @@ colunas_voos <- cols_only(
 )
 
 flights <- read_csv_chunked(
-  "flights.csv.zip",
+  "datasets/flights.csv.zip",
   callback = DataFrameCallback$new(getStats),
   chunk_size = 1000000,
   col_types = colunas_voos
@@ -88,7 +88,7 @@ head(flights)
 
 ```{r}
 airlines <- read_csv(
-  "airlines.csv",
+  "datasets/airlines.csv",
   show_col_types = FALSE
 )
 
@@ -105,7 +105,7 @@ colunas_aeroportos <- cols_only(
 )
 
 airports <- read_csv(
-  "airports.csv",
+  "datasets/airports.csv",
   col_types = colunas_aeroportos
 )
 
