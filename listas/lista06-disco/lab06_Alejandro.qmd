@@ -15,7 +15,7 @@ library(RSQLite)
 ```{r}
 #1
 path <- getwd()
-fname <- file.path(path, "disco.db")
+fname <- file.path(path, "datasets", "disco.db")
 ```
 
 ```{r}
